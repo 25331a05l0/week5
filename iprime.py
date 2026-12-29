@@ -6,7 +6,7 @@ else:
         if(n%i==0):
                 print("it is a not a prime number\n")
                 break
-        else:
+     else:
                 print("given number is prime number\n",n)
                 
                 
